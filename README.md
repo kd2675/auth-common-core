@@ -31,4 +31,4 @@
 ## 참고
 - 라이브러리 모듈이라 `bootRun` 대상이 아닙니다.
 - 현재 코드 기준 주요 사용처는 `auth-back-server`, `zeroq-back-service`, `muse-back-service`, `semo-back-service`입니다.
-- 계약 변경 시 하위 서비스 전반에 영향이 있으므로 DTO/예외 호환성을 우선합니다.
+- 계약 변경 시 하위 서비스 전반에 영향이 있으므로 DTO/예외 호환성을 우선합니다. Feign client 변경은 `auth-back-server`와 호출 서비스 양쪽에서 검증합니다.
